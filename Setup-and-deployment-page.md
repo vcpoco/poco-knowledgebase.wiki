@@ -35,7 +35,8 @@ add tsconfig.json for compiler option
   "compilerOptions": {
     "baseUrl": "./poco-knowledgebase/"
   }
-}```
+}
+```
 4) Deployment 
  The static website is hosted using github pages. Under setting section of repository select `pages` from the sidebar . Under `build and deployment` select `source` as `deploy from a branch` and source as /root.
 
