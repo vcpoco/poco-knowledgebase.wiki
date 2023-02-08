@@ -1,7 +1,9 @@
 Welcome to the poco-knowledgebase wiki!
 Steps to setup Docusaurus . . .
 
-1) Install Docusaurus using command `npx create-docusaurus@latest my-website classic`
+## Heading 2 
+1) Installation 
+Install Docusaurus using command `npx create-docusaurus@latest my-website classic`
   *   my-website -> name of project
   *   classic -> theme used 
   *   [Official Documentation ](https://docusaurus.io/docs)
