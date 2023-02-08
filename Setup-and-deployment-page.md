@@ -12,7 +12,7 @@ Install Docusaurus using command `npx create-docusaurus@latest my-website classi
   *   run server using `npm run start`.
 
 ## 3) Configuration 
-     you should not have to write your docusaurus.config.js from scratch even if you are developing your site. All templates come with a docusaurus.config.js  ,that includes defaults for the common options.
+You should not have to write your docusaurus.config.js from scratch even if you are developing your site. All templates come with a docusaurus.config.js  ,that includes defaults for the common options.
 
  *   [Site metadata](https://docusaurus.io/docs/configuration#site-metadata)
  *   [Deployment configurations](https://docusaurus.io/docs/configuration#deployment-configurations)
