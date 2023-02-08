@@ -1,18 +1,17 @@
 Welcome to the poco-knowledgebase wiki!
 Steps to setup Docusaurus . . .
 
-## Heading 2 
-1) Installation 
+## 1) Installation 
 Install Docusaurus using command `npx create-docusaurus@latest my-website classic`
   *   my-website -> name of project
   *   classic -> theme used 
   *   [Official Documentation ](https://docusaurus.io/docs)
 
-2) Commands to run the project 
+## 2) Commands to run the project 
   *   first build the project using  `npm run build`
   *   run server using `npm run start`.
 
-3) Configuration 
+## 3) Configuration 
      you should not have to write your docusaurus.config.js from scratch even if you are developing your site. All templates come with a docusaurus.config.js  ,that includes defaults for the common options.
 
  *   [Site metadata](https://docusaurus.io/docs/configuration#site-metadata)
@@ -37,7 +36,7 @@ add tsconfig.json for compiler option
   }
 }
 ```
-4) Deployment 
+## 4) Deployment 
  The static website is hosted using github pages. Under setting section of repository select `pages` from the sidebar . Under `build and deployment` select `source` as `deploy from a branch` and source as /root.
 
 add new folder in repo name `.github/workflow` place a file `deploy.yml`. copy the folloing code 
