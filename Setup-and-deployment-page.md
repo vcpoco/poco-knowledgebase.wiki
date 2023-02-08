@@ -2,23 +2,21 @@ Welcome to the poco-knowledgebase wiki!
 Steps to setup Docusaurus . . .
 
 1) Install Docusaurus using command `npx create-docusaurus@latest my-website classic`
- my-website -> name of project
- classic -> theme used 
- ##see also 
- https://docusaurus.io/docs
+  *   my-website -> name of project
+  *   classic -> theme used 
+  *   [Official Documentation ](https://docusaurus.io/docs)
 
 2) Commands to run the project 
- first build the project using  `npm run build`
- run server using `npm run start`.
+  *   first build the project using  `npm run build`
+  *   run server using `npm run start`.
 
 3) Configuration 
- you should not have to write your docusaurus.config.js from scratch even if you are developing your site. All templates come with a docusaurus.config.js 
- that includes defaults for the common options.
+     you should not have to write your docusaurus.config.js from scratch even if you are developing your site. All templates come with a docusaurus.config.js  ,that includes defaults for the common options.
 
- [Site metadata](https://docusaurus.io/docs/configuration#site-metadata)
- [Deployment configurations](https://docusaurus.io/docs/configuration#deployment-configurations)
- [Theme, plugin, and preset configurations](https://docusaurus.io/docs/configuration#theme-plugin-and-preset-configurations)
- [Custom configurations](https://docusaurus.io/docs/configuration#custom-configurations)
+ *   [Site metadata](https://docusaurus.io/docs/configuration#site-metadata)
+ *   [Deployment configurations](https://docusaurus.io/docs/configuration#deployment-configurations)
+ *   [Theme, plugin, and preset configurations](https://docusaurus.io/docs/configuration#theme-plugin-and-preset-configurations)
+ *   [Custom configurations](https://docusaurus.io/docs/configuration#custom-configurations)
 
  Site metadata consists of title, url, baseUrl, and favicon. all of which is necessary 
  
